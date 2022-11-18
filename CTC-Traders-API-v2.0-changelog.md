@@ -86,12 +86,6 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
   - currently, the IE015 message is the only one that can be tested by using the [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20declaration%20data%20message) endpoint
   - other messages will be supported later as the service develops, so these XSDs may be subject to change and iterated in the future
 
-## 30 May 2022
-### Documentation
-
-- The [CTC Traders API phase 5 service guide](https://developer.service.hmrc.gov.uk/guides/ctc-traders-phase5-service-guide/) is now available:
-  - it will be reviewed and updated as the API changes
-
 ## 16 May 2022
 ### Features
 
