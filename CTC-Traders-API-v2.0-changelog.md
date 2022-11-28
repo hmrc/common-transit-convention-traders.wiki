@@ -1,5 +1,17 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 28 November 2022
+### Features
+
+- The [Get a cached message related to an arrival and message ID](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Get%20a%20cached%20message%20related%20to%20an%20arrival%20and%20message%20ID) endpoint can now format bodies of successful responses as follows:
+
+  - if the `Accept` header of a valid request message is `application/vnd.hmrc.2.0+json`, the body field that contains the message with the corresponding ID sent in the request will be returned in JSON format
+  - if the `Accept` header of a valid request message is `application/vnd.hmrc.2.0+json-xml`, the body field that contains the message with the corresponding ID sent in the request will be returned in XML format
+  - if the `Accept` header of a request message is set to any other value, an HTTP status code 406 (Not Acceptable) is returned
+  - the JSON schema used to validate messages are available on [GitHub](https://github.com/hmrc/transit-movements-validator/tree/main/conf/json)
+
+- The [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Get%20all%20cached%20arrivals) and [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Get%20all%20cached%20departures) endpoints now have the optional query string parameter `updatedSince`, which enables you to filter for arrivals/departures (as applicable) updated after a specific date and time.
+
 ## 15 November 2022
 ### Features
 
