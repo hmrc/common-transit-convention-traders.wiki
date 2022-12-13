@@ -1,5 +1,14 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 13 December 2022
+### Features
+
+- You can use the new [Send a message related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20message%20related%20to%20an%20arrival) endpoint to send an ‘Unloading Remarks’ E_ULD_REM (IE044) XML message to a customs office of destination - any messages sent are validated, stored, and attached to your movement, so you can update the status of the movement:
+
+  - a successful response is an HTTP status code 202
+  - if an XML message is invalid, an HTTP status code 400 is returned
+  - if the supplied arrival ID (in the URI) is invalid, an HTTP status code 404 is returned
+
 ## 28 November 2022
 ### Features
 
