@@ -1,9 +1,26 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 5 January 2023
+### Features
+
+- The [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Get%20all%20cached%20arrivals) and [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Get%20all%20cached%20departures) endpoints now have the optional query string parameter `movementEORI`, which enables you to filter 'Arrival Notification' E_ARR_NOT (IE007) messages and 'Declaration Data' E_DEC_DAT (IE015) messages (as applicable) by the movement EORI number:
+
+  - if a request includes a valid `movementEORI` number and uses the optional query string parameter `updatedSince`, the relevant endpoint will return only movements for your enrolment EORI number and the specified movement EORI number updated after the specified date and time
+  - if a request includes a valid `movementEORI` number but does not use the optional query string parameter `updatedSince`, the relevant endpoint will return only movements for your enrolment EORI number and the specified movement EORI number
+  - if a request does not include a valid `movementEORI` number but uses the optional query string parameter `updatedSince`, the relevant endpoint will return all movements for your enrolment EORI number and the relevant movement type (arrival or departure) updated after the specified date and time
+  - if a request does not include a valid `movementEORI` number and does not use the optional query string parameter `updatedSince`, the relevant endpoint will return all movements for your enrolment EORI number and the relevant movement type (arrival or departure)
+  - if no matching arrivals/departures are found, an HTTP status code 404 is returned
+
+- You can now use the [Send a message related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20message%20related%20to%20an%20arrival) endpoint to send an ‘Unloading Remarks’ E_ULD_REM (IE044) JSON message to a customs office of destination - any messages sent are validated, stored, and attached to your movement, so you can update the status of the movement:
+
+  - a successful response is an HTTP status code 202
+  - if a JSON message is invalid, an HTTP status code 400 is returned
+  - if the supplied arrival ID (in the URI) is invalid, an HTTP status code 404 is returned
+
 ## 13 December 2022
 ### Features
 
-- You can use the new [Send a message related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20message%20related%20to%20an%20arrival) endpoint to send an ‘Unloading Remarks’ E_ULD_REM (IE044) XML message to a customs office of destination - any messages sent are validated, stored, and attached to your movement, so you can update the status of the movement:
+- You can now use the [Send a message related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20message%20related%20to%20an%20arrival) endpoint to send an ‘Unloading Remarks’ E_ULD_REM (IE044) XML message to a customs office of destination - any messages sent are validated, stored, and attached to your movement, so you can update the status of the movement:
 
   - a successful response is an HTTP status code 202
   - if an XML message is invalid, an HTTP status code 400 is returned
@@ -52,14 +69,14 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 ## 26 October 2022
 ### Features
 
-- You can now use the new [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoint to send an ‘Arrival Notification’ E_ARR_NOT (IE007) JSON message to notify a customs office of destination that a movement has arrived:
+- You can now use the [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoint to send an ‘Arrival Notification’ E_ARR_NOT (IE007) JSON message to notify a customs office of destination that a movement has arrived:
   - a successful response is an HTTP status code 202
   - if a JSON message is invalid, an HTTP status code 400 is returned
 
 ## 24 October 2022
 ### Features
 
-- You can use the new [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoint to send an 'Arrival Notification' E_ARR_NOT (IE007) XML message to notify a customs office of destination that a movement has arrived:
+- You can now use the [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoint to send an 'Arrival Notification' E_ARR_NOT (IE007) XML message to notify a customs office of destination that a movement has arrived:
   - a successful response is an HTTP status code 202
   - if an XML message is invalid, an HTTP status code 400 is returned
 - Any JSON messages that you send to the API are now validated, stored, converted to XML, and attached to your movement, so you can update the status of the movement:
