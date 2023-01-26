@@ -1,5 +1,11 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 26 January 2023
+### Features
+
+- [CTC Traders API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0) now uses the HMRC [Push Pull Notifications API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/push-pull-notifications-api/1.0) to ensure that you receive arrival and departure messages as soon as they are sent by the NCTS.
+- Successful responses for the [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20declaration%20data%20message) and [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoints now include an optional `boxId`, which you can use to match a movement to any messages received from the Push Pull Notifications API.
+
 ## 5 January 2023
 ### Features
 
@@ -127,7 +133,7 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 ## 16 May 2022
 ### Features
 
-- [CTC Traders API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0) (Beta) is now available:
+- [CTC Traders API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0) (Beta) is now available for testing:
   - it will replace v1.0 of the API and supports only NCTS phase 5
 - You can use the [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20declaration%20data%20message) endpoint to create a phase 5 movement:
   - use of this endpoint is limited to users with CTC EORI enrolment
