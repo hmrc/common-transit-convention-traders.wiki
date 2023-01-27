@@ -4,7 +4,7 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 ### Features
 
 - [CTC Traders API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0) now uses the HMRC [Push Pull Notifications API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/push-pull-notifications-api/1.0) to ensure that you receive arrival and departure messages as soon as they are sent by the NCTS.
-- Successful responses for the [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20declaration%20data%20message) and [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoints now include an optional `boxId`, which you can use to match a movement to any messages received from the Push Pull Notifications API.
+- Successful responses for the [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20a%20declaration%20data%20message) and [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0#Send%20an%20arrival%20notification%20message) endpoints now include an optional box identifier (`boxId`), which you can use to match a movement to any messages received from the Push Pull Notifications API.
 
 ## 5 January 2023
 ### Features
