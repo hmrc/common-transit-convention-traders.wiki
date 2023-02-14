@@ -1,5 +1,13 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 13 February 2023
+### Features
+
+- [CTC Traders API v2.0](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0) now uses:
+
+  - the [OpenAPI Specification](https://swagger.io/specification/v3/) (OAS), which is an industry standard for documenting REST APIs that provides a better developer experience
+  - a three-panel, responsive layout for displaying API reference content that you can also use to download the API definition as a YAML file
+
 ## 26 January 2023
 ### Features
 
