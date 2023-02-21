@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 21 February 2023
+### Features
+
+- GET single message and GET all message endpoints now have a `status` parameter that you can use to check the status of a message.
+
 ## 13 February 2023
 ### Features
 
