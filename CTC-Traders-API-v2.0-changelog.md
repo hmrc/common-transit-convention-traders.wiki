@@ -1,5 +1,17 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 16 March 2023
+### Breaking change
+
+- [XML schema files](https://github.com/hmrc/transit-movements-validator/tree/main/conf/xsd) used by the API to validate messages now include a `messageSender` parameter for the following message types:
+  - IE007 Arrival Notification
+  - IE013 Declaration Amendment
+  - IE014 Declaration Invalidation Request
+  - IE015 Declaration Data
+  - IE044 Unloading Remarks
+  - IE141 Information About Non-Arrived Movement
+  - IE170 Presentation Notification For The Pre-Lodged Declaration
+
 ## 21 February 2023
 ### Features
 
