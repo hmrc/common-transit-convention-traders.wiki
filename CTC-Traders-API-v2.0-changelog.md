@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 3 April 2023
+### Features
+
+- If the `Accept` header of a valid [Get the body of a cached message related to a departure and message ID](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getMessageBodyRelatedToDepartureAndMessageID) or [Get the body of a cached message related to an arrival and message ID](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getMessageBodyRelatedToArrivalAndMessageID) message is `application/vnd.hmrc.2.0+xml`, the body field in a successful response that contains the message with the corresponding ID sent in the request will be returned in XML format.
+
 ## 16 March 2023
 ### Breaking change
 
