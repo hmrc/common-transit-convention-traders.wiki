@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 2 May 2023
+### Features
+
+- HTTP status code 400 errors for `POST` endpoints now include a new error code called `BUSINESS_VALIDATION_ERROR` that helps you to determine why a message failed and whether you must correct it and resubmit it.
+
 ## 3 April 2023
 ### Features
 
@@ -20,7 +25,7 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 ## 21 February 2023
 ### Features
 
-- GET single message and GET all message endpoints now have a `status` parameter that you can use to check the status of a message.
+- `GET` single message and `GET` all message endpoints now have a `status` parameter that you can use to check the status of a message.
 
 ## 13 February 2023
 ### Features
@@ -135,7 +140,7 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 ## 29 September 2022
 ### Features
 
-- The existing GET endpoints now return more data. Depending on the context, the information returned includes the following:
+- The existing `GET` endpoints now return more data. Depending on the context, the information returned includes the following:
   - departure ID
   - updated date
   - created timestamp
