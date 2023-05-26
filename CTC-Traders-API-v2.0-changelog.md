@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 26 May 2023
+### Features
+
+- Push notifications now include a `notificationType` field, which is set to `MESSAGE_RECEIVED` when a new message is received. The message body may be displayed as a string in XML format embedded in the JSON. For more information, see [CTC Traders API phase 5 service guide](https://developer.service.hmrc.gov.uk/guides/ctc-traders-phase5-service-guide/documentation/developer-setup.html#message-received-push-notifications).
+
 ## 2 May 2023
 ### Features
 
