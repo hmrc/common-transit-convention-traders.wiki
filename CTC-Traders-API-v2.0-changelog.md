@@ -1,5 +1,17 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 19 June 2023
+### Features
+
+- The [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedArrivals) and [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedDepartures) endpoints now have the optional query parameter `localReferenceNumber`, which enables you to search for transit movements by Local Reference Number (LRN). You can also use the parameter to search for partial matches.
+- The [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedArrivals), [Get all cached messages related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedMessagesRelatedToArrival), [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedDepartures), and [Get all cached messages related to a departure](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedMessagesRelatedToDeparture) endpoints now have the following optional query parameters for filtering responses:
+
+  - use `count` to specify the number of items per page in multi-page search results of transit movements or messages - default value is `25`
+  - use `page` to specify a page number in multi-page search results of transit movements or messages
+  - use `receivedUntil` to get transit movements updated before or at the specified date and time, or to get messages received before or at the specified date and time (whichever is applicable) - this is useful for preventing the addition of a new movement or message to multi-page search results while you are traversing them
+- When using the optional query string parameter `updatedSince` with the [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedArrivals) and [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedDepartures) endpoints, an HTTP status code 200 (OK) is now returned if the specified date results in no messages being returned.
+- When using the optional query string parameter `receivedSince` with the [Get all cached messages related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedMessagesRelatedToArrival) and [Get all cached messages related to a departure](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedMessagesRelatedToDeparture) endpoints, an HTTP status code 200 (OK) is now returned if the specified date results in an empty array of movements being returned.
+
 ## 5 June 2023
 ### Features
 
