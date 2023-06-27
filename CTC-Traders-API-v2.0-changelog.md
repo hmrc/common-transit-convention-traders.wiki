@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 26 June 2023
+### Features
+
+- The [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedArrivals), [Get all cached messages related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedMessagesRelatedToArrival), [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedDepartures), and [Get all cached messages related to a departure](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedMessagesRelatedToDeparture) endpoints now includes a `totalCount` value when returning a list of filtered items, which lets you know how many pages of search results have been returned.
+
 ## 19 June 2023
 ### Features
 
