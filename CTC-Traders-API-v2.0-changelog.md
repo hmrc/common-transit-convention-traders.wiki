@@ -1,5 +1,25 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 28 June 2023
+### Features
+
+- You can now use CTC Traders API v2.0 to send large messages:
+
+  - a large message is defined as up to 5MB in size - this limit will later increase to 8MB
+  - the large messages capability applies only to POST endpoints
+  - you can use the large messages functionality of the API to send both large and small messages, but you cannot use the small messages functionality of the API to send large messages
+  - you should consider using the large messages functionality if the transit movements that you usually handle contain large consignments
+  - note that rule [G0005](https://developer.service.hmrc.gov.uk/guides/ctc-traders-phase5-tis/documentation/rules-g.html#g0005) in the NCTS5 technical interface specification restricts the declaration goods item number (a master count of goods items lines) in a transit declaration to a maximum of 1,999
+  - if quick response times from the NCTS matter to you or the traders you serve and if your message sizes never exceed 5MB, you should use only the small messages functionality of the API
+  - if you decide to use the large messages functionality, consider making use of our [Push Pull Notifications API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/push-pull-notifications-api/1.0) to have automatic notifications sent from the NCTS in near real time
+  - to send a large message, you call the API with an empty payload - a successful response will include:
+    - a URL and additional metadata that you must use when uploading your file
+    - a message ID that allows you track the status of that specific message
+
+- Push notifications now include a `notificationType` field, which is set to `SUBMISSION_NOTIFICATION` when the result of a trader submission is available, with details of the result provided in JSON.
+
+- When using the optional query string parameters `count` and `page` with the [Get all cached arrivals](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedArrivals), [Get all cached messages related to an arrival](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/getAllCachedMessagesRelatedToArrival), [Get all cached departures](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedDepartures), and [Get all cached messages related to a departure](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/getAllCachedMessagesRelatedToDeparture) endpoints, an HTTP status code 404 (Not Found) is now returned if you specify a count or page greater than `1` that returns an empty list.
+
 ## 26 June 2023
 ### Features
 
