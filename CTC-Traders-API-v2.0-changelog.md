@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 25 July 2023
+### Features
+- Push notification responses and all POST endpoint responses now separate `messageId` from `arrivalId` or `departureId` (whichever is applicable), which improves the accessibility of the responses.
+- Message received push notifications now include the `messageType`.
+
 ## 28 June 2023
 ### Features
 
