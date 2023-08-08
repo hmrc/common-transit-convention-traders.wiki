@@ -1,7 +1,13 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 8 August 2023
+### Features
+
+- When using any of the POST endpoints, if you set `Content-Type` to `application/json` and submit a JSON message with a size less than or equal to 5MB, your message will now be rejected if the size of the converted XML exceeds 5MB.
+
 ## 25 July 2023
 ### Features
+
 - Push notification responses and all POST endpoint responses now separate `messageId` from `arrivalId` or `departureId` (whichever is applicable), which improves the accessibility of the responses.
 - Message received push notifications now include the `messageType`.
 
