@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 17 August 2023
+### Features
+
+- Push notifications now include `enrollmentEORINumber` so that you can correlate them by customer. An NCTS5 `enrollmentEORINumber` is equivalent to an NCTS4 `customerId`. Push notifications for movements submitted before this change are not affected, but push notifications for any new movements submitted after this change will include `enrollmentEORINumber`.
+
 ## 8 August 2023
 ### Features
 
