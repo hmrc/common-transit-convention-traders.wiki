@@ -1,5 +1,10 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 31 August 2023
+### Features
+
+- A successful response for [Send a declaration data message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Departures/operation/postDeclarationDataMessage) and [Send an arrival notification message](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page#tag/Arrivals/operation/postArrivalNotificationMessage) now includes a `messageId` and a URI of the response message.
+
 ## 17 August 2023
 ### Features
 
