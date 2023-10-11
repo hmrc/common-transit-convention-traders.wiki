@@ -1,5 +1,13 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 11 October 2023
+### Breaking change
+
+- The priority of the 'Control Result' data group in message type 'Release for Transit' E_REL_TRA (IE029) has changed from 'D' (Dependent) to 'O' (Optional).
+
+### Documentation
+-  Added two scenarios when an LRN can be reused to section [Reuse of Local Reference Numbers](https://developer.service.hmrc.gov.uk/guides/ctc-traders-phase5-service-guide/documentation/developer-setup.html#reuse-of-local-reference-numbers) of CTC Traders API phase 5 service guide.
+
 ## 31 August 2023
 ### Features
 
