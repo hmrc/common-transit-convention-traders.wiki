@@ -1,5 +1,9 @@
 Learn about API features, enhancements, fixes, breaking changes, deprecations, and documentation changes.
 
+## 29 May 2024
+### Documentation
+- Updated Time to Live (TTL) from 31 days to 60 days for all API's
+
 ## 11 October 2023
 ### Breaking change
 
