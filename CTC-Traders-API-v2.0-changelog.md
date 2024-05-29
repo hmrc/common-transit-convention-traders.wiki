@@ -2,7 +2,7 @@ Learn about API features, enhancements, fixes, breaking changes, deprecations, a
 
 ## 29 May 2024
 ### Documentation
-- Updated Time to Live (TTL) from 31 days to 60 days for all API's in [API Documentation] (https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page). 
+- Updated Time to Live (TTL) from 31 days to 60 days for all API's in [API Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/common-transit-convention-traders/2.0/oas/page)
 
 ## 11 October 2023
 ### Breaking change
